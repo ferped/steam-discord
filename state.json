@@ -9709,7 +9709,7 @@
         "firstPlayPosted": false
       },
       "3430340": {
-        "playtime": 3850,
+        "playtime": 3880,
         "name": "Dice A Million",
         "firstPlayPosted": false
       },
@@ -9865,8 +9865,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 159220,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 159250,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
