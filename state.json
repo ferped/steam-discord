@@ -1365,7 +1365,7 @@
       }
     },
     "level": 10,
-    "weeklyMinutes": 13,
+    "weeklyMinutes": 0,
     "weeklyTotal": 42017,
     "weeklyTopGame": "Big Walk",
     "newGames": 0
@@ -8334,7 +8334,7 @@
         "firstPlayPosted": false
       },
       "219990": {
-        "playtime": 804,
+        "playtime": 827,
         "name": "Grim Dawn",
         "firstPlayPosted": true
       },
@@ -9865,8 +9865,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 159317,
+    "weeklyMinutes": 23,
+    "weeklyTotal": 159340,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
