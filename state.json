@@ -1366,7 +1366,7 @@
     },
     "level": 10,
     "weeklyMinutes": 0,
-    "weeklyTotal": 42017,
+    "weeklyTotal": null,
     "weeklyTopGame": "Big Walk",
     "newGames": 0
   },
@@ -3670,7 +3670,7 @@
     },
     "level": 20,
     "weeklyMinutes": 0,
-    "weeklyTotal": 388743,
+    "weeklyTotal": null,
     "weeklyTopGame": "Big Walk",
     "newGames": 0
   },
@@ -4874,7 +4874,7 @@
     },
     "level": 16,
     "weeklyMinutes": 0,
-    "weeklyTotal": 0,
+    "weeklyTotal": null,
     "weeklyTopGame": null,
     "newGames": 0
   },
@@ -7862,7 +7862,7 @@
     },
     "level": 29,
     "weeklyMinutes": 0,
-    "weeklyTotal": 437366,
+    "weeklyTotal": null,
     "weeklyTopGame": "Big Walk",
     "newGames": 0
   },
@@ -8334,7 +8334,7 @@
         "firstPlayPosted": false
       },
       "219990": {
-        "playtime": 827,
+        "playtime": 854,
         "name": "Grim Dawn",
         "firstPlayPosted": true
       },
@@ -9865,8 +9865,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 23,
-    "weeklyTotal": 159340,
+    "weeklyMinutes": 0,
+    "weeklyTotal": null,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
@@ -9897,6 +9897,7 @@
     "2026_2965": true,
     "2026_2966": true,
     "2026_2967": true,
-    "2026_2968": true
+    "2026_2968": true,
+    "2026_2969": true
   }
 }
