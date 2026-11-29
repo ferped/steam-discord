@@ -1204,7 +1204,7 @@
         "firstPlayPosted": false
       },
       "1478500": {
-        "playtime": 995,
+        "playtime": 1008,
         "name": "Big Walk",
         "firstPlayPosted": true
       },
@@ -1365,8 +1365,8 @@
       }
     },
     "level": 10,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 42004,
+    "weeklyMinutes": 13,
+    "weeklyTotal": 42017,
     "weeklyTopGame": "Big Walk",
     "newGames": 0
   },
