@@ -9633,6 +9633,11 @@
         "name": "He is Coming",
         "firstPlayPosted": false
       },
+      "2849750": {
+        "playtime": 0,
+        "name": "KILLDOZER SIMULATOR",
+        "firstPlayPosted": false
+      },
       "2868840": {
         "playtime": 956,
         "name": "Slay the Spire 2",
@@ -9868,7 +9873,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 159436,
     "weeklyTopGame": "Grim Dawn",
-    "newGames": 0
+    "newGames": 1
   },
   "steamSales": {},
   "sales": {},
