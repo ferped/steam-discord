@@ -9634,7 +9634,7 @@
         "firstPlayPosted": false
       },
       "2849750": {
-        "playtime": 136,
+        "playtime": 146,
         "name": "KILLDOZER SIMULATOR",
         "firstPlayPosted": true
       },
@@ -9870,8 +9870,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 159572,
+    "weeklyMinutes": 10,
+    "weeklyTotal": 159582,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
