@@ -6810,7 +6810,7 @@
         "firstPlayPosted": false
       },
       "438100": {
-        "playtime": 432,
+        "playtime": 463,
         "name": "VRChat",
         "firstPlayPosted": false
       },
@@ -7861,8 +7861,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 437456,
+    "weeklyMinutes": 31,
+    "weeklyTotal": 437487,
     "weeklyTopGame": "Slay the Spire 2",
     "newGames": 0
   },
