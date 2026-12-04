@@ -6810,7 +6810,7 @@
         "firstPlayPosted": false
       },
       "438100": {
-        "playtime": 342,
+        "playtime": 372,
         "name": "VRChat",
         "firstPlayPosted": false
       },
@@ -7861,8 +7861,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 437366,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 437396,
     "weeklyTopGame": "Slay the Spire 2",
     "newGames": 0
   },
@@ -9634,7 +9634,7 @@
         "firstPlayPosted": false
       },
       "2849750": {
-        "playtime": 186,
+        "playtime": 202,
         "name": "KILLDOZER SIMULATOR",
         "firstPlayPosted": true
       },
@@ -9870,8 +9870,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 40,
-    "weeklyTotal": 159622,
+    "weeklyMinutes": 16,
+    "weeklyTotal": 159638,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
