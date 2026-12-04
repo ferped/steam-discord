@@ -4988,10 +4988,10 @@
       }
     },
     "level": 16,
-    "weeklyMinutes": 188974,
+    "weeklyMinutes": 0,
     "weeklyTotal": 188974,
     "weeklyTopGame": "Wallpaper Engine",
-    "newGames": 23
+    "newGames": 0
   },
   "76561198089331916": {
     "games": {
@@ -9749,7 +9749,7 @@
         "firstPlayPosted": false
       },
       "2849750": {
-        "playtime": 262,
+        "playtime": 279,
         "name": "KILLDOZER SIMULATOR",
         "firstPlayPosted": true
       },
@@ -9985,8 +9985,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 159698,
+    "weeklyMinutes": 17,
+    "weeklyTotal": 159715,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
