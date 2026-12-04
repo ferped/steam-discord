@@ -6925,7 +6925,7 @@
         "firstPlayPosted": false
       },
       "438100": {
-        "playtime": 463,
+        "playtime": 487,
         "name": "VRChat",
         "firstPlayPosted": false
       },
@@ -7976,8 +7976,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 437487,
+    "weeklyMinutes": 24,
+    "weeklyTotal": 437511,
     "weeklyTopGame": "VRChat",
     "newGames": 0
   },
