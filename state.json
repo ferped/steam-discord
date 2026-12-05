@@ -3463,7 +3463,7 @@
         "firstPlayPosted": false
       },
       "1799840": {
-        "playtime": 60,
+        "playtime": 90,
         "name": "Queen's Domain",
         "firstPlayPosted": true
       },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 30,
-    "weeklyTotal": 388803,
+    "weeklyTotal": 388833,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -7991,7 +7991,7 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 14,
+    "weeklyMinutes": 0,
     "weeklyTotal": 437585,
     "weeklyTopGame": "VRChat",
     "newGames": 0
@@ -9999,14 +9999,14 @@
         "firstPlayPosted": false
       },
       "5345040": {
-        "playtime": 233,
+        "playtime": 271,
         "name": "Stick A Fork",
         "firstPlayPosted": true
       }
     },
     "level": 31,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 159972,
+    "weeklyMinutes": 38,
+    "weeklyTotal": 160010,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
