@@ -4817,7 +4817,7 @@
         "firstPlayPosted": false
       },
       "1382070": {
-        "playtime": 30,
+        "playtime": 38,
         "name": "Viewfinder",
         "firstPlayPosted": true
       },
@@ -4988,8 +4988,8 @@
       }
     },
     "level": 16,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 189004,
+    "weeklyMinutes": 8,
+    "weeklyTotal": 189012,
     "weeklyTopGame": "Wallpaper Engine",
     "newGames": 0
   },
@@ -9984,14 +9984,14 @@
         "firstPlayPosted": false
       },
       "5345040": {
-        "playtime": 1,
+        "playtime": 31,
         "name": "Stick A Fork",
         "firstPlayPosted": true
       }
     },
     "level": 31,
-    "weeklyMinutes": 1,
-    "weeklyTotal": 159740,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 159770,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
