@@ -3463,9 +3463,9 @@
         "firstPlayPosted": false
       },
       "1799840": {
-        "playtime": 0,
+        "playtime": 30,
         "name": "Queen's Domain",
-        "firstPlayPosted": false
+        "firstPlayPosted": true
       },
       "1817070": {
         "playtime": 558,
@@ -3674,9 +3674,9 @@
       }
     },
     "level": 20,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 388743,
-    "weeklyTopGame": null,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 388773,
+    "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
   "76561198197833939": {
@@ -7795,7 +7795,7 @@
         "firstPlayPosted": false
       },
       "2322010": {
-        "playtime": 1729,
+        "playtime": 1759,
         "name": "God of War Ragnarök",
         "firstPlayPosted": true
       },
@@ -7992,7 +7992,7 @@
     },
     "level": 30,
     "weeklyMinutes": 30,
-    "weeklyTotal": 437541,
+    "weeklyTotal": 437571,
     "weeklyTopGame": "VRChat",
     "newGames": 0
   },
@@ -9999,14 +9999,14 @@
         "firstPlayPosted": false
       },
       "5345040": {
-        "playtime": 173,
+        "playtime": 203,
         "name": "Stick A Fork",
         "firstPlayPosted": true
       }
     },
     "level": 31,
     "weeklyMinutes": 30,
-    "weeklyTotal": 159912,
+    "weeklyTotal": 159942,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
