@@ -6629,6 +6629,11 @@
         "name": "Cuphead",
         "firstPlayPosted": false
       },
+      "271590": {
+        "playtime": 0,
+        "name": "Grand Theft Auto V Legacy",
+        "firstPlayPosted": false
+      },
       "274170": {
         "playtime": 0,
         "name": "Hotline Miami 2: Wrong Number",
@@ -7924,6 +7929,11 @@
         "name": "Pet Lands",
         "firstPlayPosted": false
       },
+      "3240220": {
+        "playtime": 0,
+        "name": "Grand Theft Auto V Enhanced",
+        "firstPlayPosted": false
+      },
       "3241660": {
         "playtime": 1851,
         "name": "R.E.P.O.",
@@ -7979,7 +7989,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 437511,
     "weeklyTopGame": "VRChat",
-    "newGames": 0
+    "newGames": 2
   },
   "76561198131238066": {
     "games": {
