@@ -3462,6 +3462,11 @@
         "name": "Vampire Survivors",
         "firstPlayPosted": false
       },
+      "1799840": {
+        "playtime": 0,
+        "name": "Queen's Domain",
+        "firstPlayPosted": false
+      },
       "1817070": {
         "playtime": 558,
         "name": "Marvel’s Spider-Man Remastered",
@@ -3672,7 +3677,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 388743,
     "weeklyTopGame": null,
-    "newGames": 0
+    "newGames": 1
   },
   "76561198197833939": {
     "games": {
@@ -9994,14 +9999,14 @@
         "firstPlayPosted": false
       },
       "5345040": {
-        "playtime": 113,
+        "playtime": 143,
         "name": "Stick A Fork",
         "firstPlayPosted": true
       }
     },
     "level": 31,
     "weeklyMinutes": 30,
-    "weeklyTotal": 159852,
+    "weeklyTotal": 159882,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
