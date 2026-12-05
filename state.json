@@ -9982,13 +9982,18 @@
         "playtime": 59,
         "name": "Clive Barker's Hellraiser: Revival Demo",
         "firstPlayPosted": false
+      },
+      "5345040": {
+        "playtime": 0,
+        "name": "Stick A Fork",
+        "firstPlayPosted": false
       }
     },
     "level": 31,
     "weeklyMinutes": 0,
     "weeklyTotal": 159739,
     "weeklyTopGame": "Grim Dawn",
-    "newGames": 0
+    "newGames": 1
   },
   "steamSales": {},
   "sales": {},
