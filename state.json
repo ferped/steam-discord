@@ -3463,7 +3463,7 @@
         "firstPlayPosted": false
       },
       "1799840": {
-        "playtime": 30,
+        "playtime": 60,
         "name": "Queen's Domain",
         "firstPlayPosted": true
       },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 30,
-    "weeklyTotal": 388773,
+    "weeklyTotal": 388803,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -7795,7 +7795,7 @@
         "firstPlayPosted": false
       },
       "2322010": {
-        "playtime": 1759,
+        "playtime": 1767,
         "name": "God of War Ragnarök",
         "firstPlayPosted": true
       },
@@ -7935,9 +7935,9 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 0,
+        "playtime": 6,
         "name": "Grand Theft Auto V Enhanced",
-        "firstPlayPosted": false
+        "firstPlayPosted": true
       },
       "3241660": {
         "playtime": 1851,
@@ -7991,8 +7991,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 437571,
+    "weeklyMinutes": 14,
+    "weeklyTotal": 437585,
     "weeklyTopGame": "VRChat",
     "newGames": 0
   },
@@ -9999,14 +9999,14 @@
         "firstPlayPosted": false
       },
       "5345040": {
-        "playtime": 203,
+        "playtime": 233,
         "name": "Stick A Fork",
         "firstPlayPosted": true
       }
     },
     "level": 31,
     "weeklyMinutes": 30,
-    "weeklyTotal": 159942,
+    "weeklyTotal": 159972,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
