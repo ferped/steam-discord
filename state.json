@@ -3674,7 +3674,7 @@
       }
     },
     "level": 20,
-    "weeklyMinutes": 7,
+    "weeklyMinutes": 0,
     "weeklyTotal": 388870,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
@@ -9999,14 +9999,14 @@
         "firstPlayPosted": false
       },
       "5345040": {
-        "playtime": 301,
+        "playtime": 340,
         "name": "Stick A Fork",
         "firstPlayPosted": true
       }
     },
     "level": 31,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 160040,
+    "weeklyMinutes": 39,
+    "weeklyTotal": 160079,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
