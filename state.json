@@ -1367,7 +1367,7 @@
     "level": 10,
     "weeklyMinutes": 0,
     "weeklyTotal": 42021,
-    "weeklyTopGame": "Goat Simulator 3",
+    "weeklyTopGame": "Persona 5 Royal",
     "newGames": 0
   },
   "76561198017069362": {
@@ -3463,7 +3463,7 @@
         "firstPlayPosted": false
       },
       "1799840": {
-        "playtime": 157,
+        "playtime": 187,
         "name": "Queen's Domain",
         "firstPlayPosted": true
       },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 30,
-    "weeklyTotal": 388900,
+    "weeklyTotal": 388930,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
