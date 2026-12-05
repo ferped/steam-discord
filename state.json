@@ -7935,7 +7935,7 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 66,
+        "playtime": 111,
         "name": "Grand Theft Auto V Enhanced",
         "firstPlayPosted": true
       },
@@ -7991,8 +7991,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 437645,
+    "weeklyMinutes": 45,
+    "weeklyTotal": 437690,
     "weeklyTopGame": "VRChat",
     "newGames": 0
   },
