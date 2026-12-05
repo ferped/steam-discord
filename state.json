@@ -3677,7 +3677,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 388743,
     "weeklyTopGame": null,
-    "newGames": 1
+    "newGames": 0
   },
   "76561198197833939": {
     "games": {
@@ -7795,7 +7795,7 @@
         "firstPlayPosted": false
       },
       "2322010": {
-        "playtime": 1699,
+        "playtime": 1729,
         "name": "God of War Ragnarök",
         "firstPlayPosted": true
       },
@@ -7991,8 +7991,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 437511,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 437541,
     "weeklyTopGame": "VRChat",
     "newGames": 0
   },
@@ -9999,14 +9999,14 @@
         "firstPlayPosted": false
       },
       "5345040": {
-        "playtime": 143,
+        "playtime": 173,
         "name": "Stick A Fork",
         "firstPlayPosted": true
       }
     },
     "level": 31,
     "weeklyMinutes": 30,
-    "weeklyTotal": 159882,
+    "weeklyTotal": 159912,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
