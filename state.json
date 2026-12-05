@@ -4988,7 +4988,7 @@
       }
     },
     "level": 16,
-    "weeklyMinutes": 8,
+    "weeklyMinutes": 0,
     "weeklyTotal": 189012,
     "weeklyTopGame": "Wallpaper Engine",
     "newGames": 0
@@ -9984,14 +9984,14 @@
         "firstPlayPosted": false
       },
       "5345040": {
-        "playtime": 31,
+        "playtime": 53,
         "name": "Stick A Fork",
         "firstPlayPosted": true
       }
     },
     "level": 31,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 159770,
+    "weeklyMinutes": 22,
+    "weeklyTotal": 159792,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
