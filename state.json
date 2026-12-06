@@ -3653,7 +3653,7 @@
         "firstPlayPosted": false
       },
       "4078430": {
-        "playtime": 357,
+        "playtime": 384,
         "name": "STAR WARS: Galactic Racer™",
         "firstPlayPosted": true
       },
@@ -3674,8 +3674,8 @@
       }
     },
     "level": 20,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 389541,
+    "weeklyMinutes": 27,
+    "weeklyTotal": 389568,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -7935,7 +7935,7 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 541,
+        "playtime": 571,
         "name": "Grand Theft Auto V Enhanced",
         "firstPlayPosted": true
       },
@@ -7992,7 +7992,7 @@
     },
     "level": 30,
     "weeklyMinutes": 30,
-    "weeklyTotal": 438120,
+    "weeklyTotal": 438150,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
