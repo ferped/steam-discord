@@ -3653,7 +3653,7 @@
         "firstPlayPosted": false
       },
       "4078430": {
-        "playtime": 267,
+        "playtime": 297,
         "name": "STAR WARS: Galactic Racer™",
         "firstPlayPosted": true
       },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 30,
-    "weeklyTotal": 389451,
+    "weeklyTotal": 389481,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -8214,7 +8214,7 @@
         "firstPlayPosted": false
       },
       "22380": {
-        "playtime": 8497,
+        "playtime": 8521,
         "name": "Fallout: New Vegas",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160128,
+    "weeklyMinutes": 24,
+    "weeklyTotal": 160152,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
