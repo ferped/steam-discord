@@ -3653,7 +3653,7 @@
         "firstPlayPosted": false
       },
       "4078430": {
-        "playtime": 297,
+        "playtime": 327,
         "name": "STAR WARS: Galactic Racer™",
         "firstPlayPosted": true
       },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 30,
-    "weeklyTotal": 389481,
+    "weeklyTotal": 389511,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -10005,7 +10005,7 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 24,
+    "weeklyMinutes": 0,
     "weeklyTotal": 160152,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
