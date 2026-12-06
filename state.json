@@ -1366,7 +1366,7 @@
     },
     "level": 10,
     "weeklyMinutes": 0,
-    "weeklyTotal": null,
+    "weeklyTotal": 42021,
     "weeklyTopGame": "Persona 5 Royal",
     "newGames": 0
   },
@@ -3653,7 +3653,7 @@
         "firstPlayPosted": false
       },
       "4078430": {
-        "playtime": 177,
+        "playtime": 207,
         "name": "STAR WARS: Galactic Racer™",
         "firstPlayPosted": true
       },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 0,
-    "weeklyTotal": null,
+    "weeklyTotal": 389391,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -4994,7 +4994,7 @@
     },
     "level": 16,
     "weeklyMinutes": 0,
-    "weeklyTotal": null,
+    "weeklyTotal": 189012,
     "weeklyTopGame": "Wallpaper Engine",
     "newGames": 0
   },
@@ -7992,7 +7992,7 @@
     },
     "level": 30,
     "weeklyMinutes": 0,
-    "weeklyTotal": null,
+    "weeklyTotal": 438090,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -10006,7 +10006,7 @@
     },
     "level": 31,
     "weeklyMinutes": 0,
-    "weeklyTotal": null,
+    "weeklyTotal": 160128,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
