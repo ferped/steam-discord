@@ -3463,7 +3463,7 @@
         "firstPlayPosted": false
       },
       "1799840": {
-        "playtime": 307,
+        "playtime": 337,
         "name": "Queen's Domain",
         "firstPlayPosted": true
       },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 30,
-    "weeklyTotal": 389050,
+    "weeklyTotal": 389080,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -7935,7 +7935,7 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 111,
+        "playtime": 141,
         "name": "Grand Theft Auto V Enhanced",
         "firstPlayPosted": true
       },
@@ -7991,8 +7991,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 437690,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 437720,
     "weeklyTopGame": "VRChat",
     "newGames": 0
   },
@@ -9899,7 +9899,7 @@
         "firstPlayPosted": false
       },
       "3796720": {
-        "playtime": 106,
+        "playtime": 107,
         "name": "Mr. Magpie’s Harmless Card Game Demo",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160095,
+    "weeklyMinutes": 1,
+    "weeklyTotal": 160096,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
