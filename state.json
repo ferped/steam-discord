@@ -3463,7 +3463,7 @@
         "firstPlayPosted": false
       },
       "1799840": {
-        "playtime": 544,
+        "playtime": 574,
         "name": "Queen's Domain",
         "firstPlayPosted": true
       },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 30,
-    "weeklyTotal": 389287,
+    "weeklyTotal": 389317,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -7935,7 +7935,7 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 480,
+        "playtime": 511,
         "name": "Grand Theft Auto V Enhanced",
         "firstPlayPosted": true
       },
@@ -7991,8 +7991,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 438059,
+    "weeklyMinutes": 31,
+    "weeklyTotal": 438090,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
