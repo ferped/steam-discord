@@ -3463,7 +3463,7 @@
         "firstPlayPosted": false
       },
       "1799840": {
-        "playtime": 574,
+        "playtime": 588,
         "name": "Queen's Domain",
         "firstPlayPosted": true
       },
@@ -3674,8 +3674,8 @@
       }
     },
     "level": 20,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 389317,
+    "weeklyMinutes": 14,
+    "weeklyTotal": 389331,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -7991,7 +7991,7 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 31,
+    "weeklyMinutes": 0,
     "weeklyTotal": 438090,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
@@ -9844,7 +9844,7 @@
         "firstPlayPosted": false
       },
       "3430340": {
-        "playtime": 4016,
+        "playtime": 4019,
         "name": "Dice A Million",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160096,
+    "weeklyMinutes": 3,
+    "weeklyTotal": 160099,
     "weeklyTopGame": "Grim Dawn",
     "newGames": 0
   },
