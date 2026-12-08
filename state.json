@@ -9844,7 +9844,7 @@
         "firstPlayPosted": false
       },
       "3430340": {
-        "playtime": 4109,
+        "playtime": 4139,
         "name": "Dice A Million",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160213,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 160243,
     "weeklyTopGame": "Dice A Million",
     "newGames": 0
   },
