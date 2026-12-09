@@ -3463,7 +3463,7 @@
         "firstPlayPosted": false
       },
       "1799840": {
-        "playtime": 1075,
+        "playtime": 1109,
         "name": "Queen's Domain",
         "firstPlayPosted": true
       },
@@ -3674,8 +3674,8 @@
       }
     },
     "level": 20,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 390055,
+    "weeklyMinutes": 34,
+    "weeklyTotal": 390089,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
