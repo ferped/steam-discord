@@ -7991,7 +7991,7 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 4,
+    "weeklyMinutes": 0,
     "weeklyTotal": 438251,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
@@ -9449,7 +9449,7 @@
         "firstPlayPosted": false
       },
       "1404850": {
-        "playtime": 1609,
+        "playtime": 1613,
         "name": "Luck be a Landlord",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 51,
-    "weeklyTotal": 160346,
+    "weeklyMinutes": 4,
+    "weeklyTotal": 160350,
     "weeklyTopGame": "Dice A Million",
     "newGames": 0
   },
