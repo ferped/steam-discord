@@ -1015,7 +1015,7 @@
       },
       "409710": {
         "playtime": 0,
-        "name": "BioShock Remastered",
+        "name": "BioShock: Legacy Edition",
         "firstPlayPosted": false
       },
       "413150": {
@@ -1464,7 +1464,7 @@
       },
       "8870": {
         "playtime": 984,
-        "name": "BioShock Infinite",
+        "name": "BioShock Infinite: Legacy Edition",
         "firstPlayPosted": false
       },
       "8930": {
@@ -2649,12 +2649,12 @@
       },
       "409710": {
         "playtime": 54,
-        "name": "BioShock Remastered",
+        "name": "BioShock: Legacy Edition",
         "firstPlayPosted": false
       },
       "409720": {
         "playtime": 0,
-        "name": "BioShock 2 Remastered",
+        "name": "BioShock 2: Legacy Edition",
         "firstPlayPosted": false
       },
       "411300": {
@@ -3743,7 +3743,7 @@
       },
       "8870": {
         "playtime": 0,
-        "name": "BioShock Infinite",
+        "name": "BioShock Infinite: Legacy Edition",
         "firstPlayPosted": false
       },
       "21670": {
@@ -4293,12 +4293,12 @@
       },
       "409710": {
         "playtime": 0,
-        "name": "BioShock Remastered",
+        "name": "BioShock: Legacy Edition",
         "firstPlayPosted": false
       },
       "409720": {
         "playtime": 0,
-        "name": "BioShock 2 Remastered",
+        "name": "BioShock 2: Legacy Edition",
         "firstPlayPosted": false
       },
       "410320": {
@@ -6336,7 +6336,7 @@
       },
       "8870": {
         "playtime": 545,
-        "name": "BioShock Infinite",
+        "name": "BioShock Infinite: Legacy Edition",
         "firstPlayPosted": false
       },
       "15320": {
@@ -6901,12 +6901,12 @@
       },
       "409710": {
         "playtime": 1122,
-        "name": "BioShock Remastered",
+        "name": "BioShock: Legacy Edition",
         "firstPlayPosted": false
       },
       "409720": {
         "playtime": 0,
-        "name": "BioShock 2 Remastered",
+        "name": "BioShock 2: Legacy Edition",
         "firstPlayPosted": false
       },
       "410110": {
@@ -7550,7 +7550,7 @@
         "firstPlayPosted": false
       },
       "1422450": {
-        "playtime": 39117,
+        "playtime": 39146,
         "name": "Deadlock",
         "firstPlayPosted": false
       },
@@ -7991,8 +7991,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 438419,
+    "weeklyMinutes": 29,
+    "weeklyTotal": 438448,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -8990,12 +8990,12 @@
       },
       "409710": {
         "playtime": 20,
-        "name": "BioShock Remastered",
+        "name": "BioShock: Legacy Edition",
         "firstPlayPosted": false
       },
       "409720": {
         "playtime": 0,
-        "name": "BioShock 2 Remastered",
+        "name": "BioShock 2: Legacy Edition",
         "firstPlayPosted": false
       },
       "410110": {
