@@ -7550,7 +7550,7 @@
         "firstPlayPosted": false
       },
       "1422450": {
-        "playtime": 39057,
+        "playtime": 39087,
         "name": "Deadlock",
         "firstPlayPosted": false
       },
@@ -7991,8 +7991,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 48,
-    "weeklyTotal": 438359,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 438389,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -8274,7 +8274,7 @@
         "firstPlayPosted": false
       },
       "67370": {
-        "playtime": 59,
+        "playtime": 72,
         "name": "The Darkness II",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160426,
+    "weeklyMinutes": 13,
+    "weeklyTotal": 160439,
     "weeklyTopGame": "Dice A Million",
     "newGames": 0
   },
