@@ -9449,7 +9449,7 @@
         "firstPlayPosted": false
       },
       "1404850": {
-        "playtime": 1636,
+        "playtime": 1637,
         "name": "Luck be a Landlord",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160441,
+    "weeklyMinutes": 1,
+    "weeklyTotal": 160442,
     "weeklyTopGame": "Stick A Fork",
     "newGames": 0
   },
