@@ -7400,7 +7400,7 @@
         "firstPlayPosted": false
       },
       "1030300": {
-        "playtime": 5479,
+        "playtime": 5509,
         "name": "Hollow Knight: Silksong",
         "firstPlayPosted": false
       },
@@ -7992,7 +7992,7 @@
     },
     "level": 30,
     "weeklyMinutes": 30,
-    "weeklyTotal": 439283,
+    "weeklyTotal": 439313,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -9754,7 +9754,7 @@
         "firstPlayPosted": false
       },
       "2667120": {
-        "playtime": 1653,
+        "playtime": 1699,
         "name": "Ballionaire",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160506,
+    "weeklyMinutes": 46,
+    "weeklyTotal": 160552,
     "weeklyTopGame": "Dice A Million",
     "newGames": 0
   },
