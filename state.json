@@ -7935,7 +7935,7 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 845,
+        "playtime": 875,
         "name": "Grand Theft Auto V Enhanced",
         "firstPlayPosted": true
       },
@@ -7991,8 +7991,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 438931,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 438961,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -9754,7 +9754,7 @@
         "firstPlayPosted": false
       },
       "2667120": {
-        "playtime": 1631,
+        "playtime": 1653,
         "name": "Ballionaire",
         "firstPlayPosted": false
       },
@@ -10005,8 +10005,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160484,
+    "weeklyMinutes": 22,
+    "weeklyTotal": 160506,
     "weeklyTopGame": "Dice A Million",
     "newGames": 0
   },
