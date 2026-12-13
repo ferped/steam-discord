@@ -7845,7 +7845,7 @@
         "firstPlayPosted": false
       },
       "2694490": {
-        "playtime": 115,
+        "playtime": 123,
         "name": "Path of Exile 2",
         "firstPlayPosted": false
       },
@@ -7996,8 +7996,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 2,
-    "weeklyTotal": 440008,
+    "weeklyMinutes": 8,
+    "weeklyTotal": 440016,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -10010,7 +10010,7 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 9,
+    "weeklyMinutes": 0,
     "weeklyTotal": 160666,
     "weeklyTopGame": "Dice A Million",
     "newGames": 0
