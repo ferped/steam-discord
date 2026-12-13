@@ -7844,6 +7844,11 @@
         "name": "Minami Lane",
         "firstPlayPosted": false
       },
+      "2694490": {
+        "playtime": 30,
+        "name": "Path of Exile 2",
+        "firstPlayPosted": false
+      },
       "2700950": {
         "playtime": 0,
         "name": "BAPBAP Playtest",
@@ -7991,10 +7996,10 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 439893,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 439923,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
-    "newGames": 0
+    "newGames": 1
   },
   "76561198131238066": {
     "games": {
@@ -10007,7 +10012,7 @@
     "level": 31,
     "weeklyMinutes": 0,
     "weeklyTotal": 160657,
-    "weeklyTopGame": "Dice A Million",
+    "weeklyTopGame": "Stick A Fork",
     "newGames": 0
   },
   "steamSales": {},
