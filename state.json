@@ -7991,7 +7991,7 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 26,
+    "weeklyMinutes": 0,
     "weeklyTotal": 439893,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
@@ -9844,7 +9844,7 @@
         "firstPlayPosted": false
       },
       "3430340": {
-        "playtime": 4236,
+        "playtime": 4284,
         "name": "Dice A Million",
         "firstPlayPosted": false
       },
@@ -10005,9 +10005,9 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160609,
-    "weeklyTopGame": "Stick A Fork",
+    "weeklyMinutes": 48,
+    "weeklyTotal": 160657,
+    "weeklyTopGame": "Dice A Million",
     "newGames": 0
   },
   "steamSales": {},
