@@ -7845,7 +7845,7 @@
         "firstPlayPosted": false
       },
       "2694490": {
-        "playtime": 243,
+        "playtime": 273,
         "name": "Path of Exile 2",
         "firstPlayPosted": false
       },
@@ -7997,7 +7997,7 @@
     },
     "level": 30,
     "weeklyMinutes": 30,
-    "weeklyTotal": 440203,
+    "weeklyTotal": 440233,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -8279,7 +8279,7 @@
         "firstPlayPosted": false
       },
       "67370": {
-        "playtime": 132,
+        "playtime": 165,
         "name": "The Darkness II",
         "firstPlayPosted": false
       },
@@ -10010,8 +10010,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 160726,
+    "weeklyMinutes": 33,
+    "weeklyTotal": 160759,
     "weeklyTopGame": "Stick A Fork",
     "newGames": 0
   },
