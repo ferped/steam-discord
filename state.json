@@ -9908,6 +9908,11 @@
         "name": "Mr. Magpie’s Harmless Card Game Demo",
         "firstPlayPosted": false
       },
+      "3808690": {
+        "playtime": 0,
+        "name": "Pathogenic",
+        "firstPlayPosted": false
+      },
       "3849000": {
         "playtime": 23,
         "name": "The Lantern of the Laughless Saint",
@@ -10013,7 +10018,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 160883,
     "weeklyTopGame": "Stick A Fork",
-    "newGames": 0
+    "newGames": 1
   },
   "steamSales": {},
   "sales": {},
