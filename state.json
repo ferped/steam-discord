@@ -4990,13 +4990,18 @@
         "playtime": 0,
         "name": "RV There Yet?",
         "firstPlayPosted": false
+      },
+      "4150720": {
+        "playtime": 0,
+        "name": "Drunken Goddess Reflux",
+        "firstPlayPosted": false
       }
     },
     "level": 16,
     "weeklyMinutes": 0,
     "weeklyTotal": 189012,
     "weeklyTopGame": "Wallpaper Engine",
-    "newGames": 0
+    "newGames": 1
   },
   "76561198089331916": {
     "games": {
@@ -9909,7 +9914,7 @@
         "firstPlayPosted": false
       },
       "3808690": {
-        "playtime": 68,
+        "playtime": 79,
         "name": "Pathogenic",
         "firstPlayPosted": true
       },
@@ -10015,8 +10020,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 14,
-    "weeklyTotal": 160954,
+    "weeklyMinutes": 11,
+    "weeklyTotal": 160965,
     "weeklyTopGame": "Stick A Fork",
     "newGames": 0
   },
