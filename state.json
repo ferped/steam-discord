@@ -7850,7 +7850,7 @@
         "firstPlayPosted": false
       },
       "2694490": {
-        "playtime": 860,
+        "playtime": 881,
         "name": "Path of Exile 2",
         "firstPlayPosted": false
       },
@@ -8001,8 +8001,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 441015,
+    "weeklyMinutes": 21,
+    "weeklyTotal": 441036,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -10020,7 +10020,7 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 33,
+    "weeklyMinutes": 0,
     "weeklyTotal": 161064,
     "weeklyTopGame": "Stick A Fork",
     "newGames": 0
