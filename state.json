@@ -9954,7 +9954,7 @@
         "firstPlayPosted": true
       },
       "4195110": {
-        "playtime": 4393,
+        "playtime": 4396,
         "name": "Ultrapool",
         "firstPlayPosted": true
       },
@@ -10015,10 +10015,10 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160883,
+    "weeklyMinutes": 3,
+    "weeklyTotal": 160886,
     "weeklyTopGame": "Stick A Fork",
-    "newGames": 1
+    "newGames": 0
   },
   "steamSales": {},
   "sales": {},
