@@ -7996,7 +7996,7 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 18,
+    "weeklyMinutes": 0,
     "weeklyTotal": 440985,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
@@ -9909,7 +9909,7 @@
         "firstPlayPosted": false
       },
       "3808690": {
-        "playtime": 54,
+        "playtime": 68,
         "name": "Pathogenic",
         "firstPlayPosted": true
       },
@@ -10015,8 +10015,8 @@
       }
     },
     "level": 31,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 160940,
+    "weeklyMinutes": 14,
+    "weeklyTotal": 160954,
     "weeklyTopGame": "Stick A Fork",
     "newGames": 0
   },
