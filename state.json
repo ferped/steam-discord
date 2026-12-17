@@ -9914,7 +9914,7 @@
         "firstPlayPosted": false
       },
       "3808690": {
-        "playtime": 213,
+        "playtime": 247,
         "name": "Pathogenic",
         "firstPlayPosted": true
       },
@@ -10020,8 +10020,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 161099,
+    "weeklyMinutes": 34,
+    "weeklyTotal": 161133,
     "weeklyTopGame": "Stick A Fork",
     "newGames": 0
   },
