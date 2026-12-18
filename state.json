@@ -6349,6 +6349,11 @@
         "name": "IL-2 Sturmovik: 1946",
         "firstPlayPosted": false
       },
+      "24010": {
+        "playtime": 0,
+        "name": "Train Simulator Classic",
+        "firstPlayPosted": false
+      },
       "25900": {
         "playtime": 0,
         "name": "King's Bounty: The Legend",
@@ -8004,7 +8009,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 441348,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
-    "newGames": 0
+    "newGames": 1
   },
   "76561198131238066": {
     "games": {
