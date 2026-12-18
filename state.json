@@ -7855,7 +7855,7 @@
         "firstPlayPosted": false
       },
       "2694490": {
-        "playtime": 1361,
+        "playtime": 1397,
         "name": "Path of Exile 2",
         "firstPlayPosted": false
       },
@@ -8006,8 +8006,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 441664,
+    "weeklyMinutes": 36,
+    "weeklyTotal": 441700,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
@@ -9919,7 +9919,7 @@
         "firstPlayPosted": false
       },
       "3808690": {
-        "playtime": 274,
+        "playtime": 304,
         "name": "Pathogenic",
         "firstPlayPosted": true
       },
@@ -10025,8 +10025,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 161160,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 161190,
     "weeklyTopGame": "Stick A Fork",
     "newGames": 0
   },
