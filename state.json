@@ -7950,7 +7950,7 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 1422,
+        "playtime": 1452,
         "name": "Grand Theft Auto V Enhanced",
         "firstPlayPosted": true
       },
@@ -8006,8 +8006,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 441725,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 441755,
     "weeklyTopGame": "Grand Theft Auto V Enhanced",
     "newGames": 0
   },
