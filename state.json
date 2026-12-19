@@ -8003,13 +8003,18 @@
         "playtime": 788,
         "name": "MECCHA CHAMELEON",
         "firstPlayPosted": true
+      },
+      "5711280": {
+        "playtime": 0,
+        "name": "Vampire Party",
+        "firstPlayPosted": false
       }
     },
     "level": 30,
     "weeklyMinutes": 0,
     "weeklyTotal": 441938,
     "weeklyTopGame": "Path of Exile 2",
-    "newGames": 0
+    "newGames": 1
   },
   "76561198131238066": {
     "games": {
