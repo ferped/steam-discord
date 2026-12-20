@@ -7855,7 +7855,7 @@
         "firstPlayPosted": false
       },
       "2694490": {
-        "playtime": 1503,
+        "playtime": 1558,
         "name": "Path of Exile 2",
         "firstPlayPosted": false
       },
@@ -8011,8 +8011,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 441938,
+    "weeklyMinutes": 55,
+    "weeklyTotal": 441993,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
