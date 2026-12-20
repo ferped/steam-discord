@@ -1366,7 +1366,7 @@
     },
     "level": 10,
     "weeklyMinutes": 0,
-    "weeklyTotal": 42021,
+    "weeklyTotal": null,
     "weeklyTopGame": "Goat Simulator 3",
     "newGames": 0
   },
@@ -3675,7 +3675,7 @@
     },
     "level": 20,
     "weeklyMinutes": 0,
-    "weeklyTotal": 390089,
+    "weeklyTotal": null,
     "weeklyTopGame": "Queen's Domain",
     "newGames": 0
   },
@@ -4999,7 +4999,7 @@
     },
     "level": 16,
     "weeklyMinutes": 0,
-    "weeklyTotal": 189012,
+    "weeklyTotal": null,
     "weeklyTopGame": null,
     "newGames": 0
   },
@@ -8012,7 +8012,7 @@
     },
     "level": 30,
     "weeklyMinutes": 0,
-    "weeklyTotal": 442198,
+    "weeklyTotal": null,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
@@ -10031,7 +10031,7 @@
     },
     "level": 32,
     "weeklyMinutes": 0,
-    "weeklyTotal": 161261,
+    "weeklyTotal": null,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
@@ -10065,6 +10065,7 @@
     "2026_2968": true,
     "2026_2969": true,
     "2026_2970": true,
-    "2026_2971": true
+    "2026_2971": true,
+    "2026_2972": true
   }
 }
