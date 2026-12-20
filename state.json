@@ -9589,7 +9589,7 @@
         "firstPlayPosted": false
       },
       "1888160": {
-        "playtime": 236,
+        "playtime": 242,
         "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
         "firstPlayPosted": false
       },
@@ -10030,8 +10030,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 36,
-    "weeklyTotal": 161297,
+    "weeklyMinutes": 6,
+    "weeklyTotal": 161303,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
