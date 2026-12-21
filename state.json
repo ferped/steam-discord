@@ -7805,7 +7805,7 @@
         "firstPlayPosted": false
       },
       "2322010": {
-        "playtime": 1886,
+        "playtime": 1916,
         "name": "God of War Ragnarök",
         "firstPlayPosted": true
       },
@@ -8011,8 +8011,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 442297,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 442327,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
