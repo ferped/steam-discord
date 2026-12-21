@@ -8589,7 +8589,7 @@
         "firstPlayPosted": false
       },
       "241600": {
-        "playtime": 4,
+        "playtime": 15,
         "name": "Rogue Legacy",
         "firstPlayPosted": false
       },
@@ -10030,8 +10030,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 161303,
+    "weeklyMinutes": 11,
+    "weeklyTotal": 161314,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
