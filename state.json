@@ -9488,6 +9488,11 @@
         "name": "Initial Drift Online",
         "firstPlayPosted": false
       },
+      "1466060": {
+        "playtime": 0,
+        "name": "Tainted Grail: The Fall of Avalon",
+        "firstPlayPosted": false
+      },
       "1501750": {
         "playtime": 99,
         "name": "Lords of the Fallen",
@@ -10033,7 +10038,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 161482,
     "weeklyTopGame": "Pathogenic",
-    "newGames": 0
+    "newGames": 1
   },
   "steamSales": {},
   "sales": {},
