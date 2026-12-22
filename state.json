@@ -7805,7 +7805,7 @@
         "firstPlayPosted": false
       },
       "2322010": {
-        "playtime": 2021,
+        "playtime": 2051,
         "name": "God of War Ragnarök",
         "firstPlayPosted": true
       },
@@ -8012,7 +8012,7 @@
     },
     "level": 30,
     "weeklyMinutes": 30,
-    "weeklyTotal": 442599,
+    "weeklyTotal": 442629,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
@@ -10035,7 +10035,7 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 31,
+    "weeklyMinutes": 0,
     "weeklyTotal": 161651,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
