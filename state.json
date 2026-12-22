@@ -9929,7 +9929,7 @@
         "firstPlayPosted": false
       },
       "3808690": {
-        "playtime": 670,
+        "playtime": 706,
         "name": "Pathogenic",
         "firstPlayPosted": true
       },
@@ -10035,8 +10035,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 161573,
+    "weeklyMinutes": 36,
+    "weeklyTotal": 161609,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
