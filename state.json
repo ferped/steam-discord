@@ -7805,7 +7805,7 @@
         "firstPlayPosted": false
       },
       "2322010": {
-        "playtime": 1991,
+        "playtime": 2021,
         "name": "God of War Ragnarök",
         "firstPlayPosted": true
       },
@@ -8011,8 +8011,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 442569,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 442599,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
@@ -9489,7 +9489,7 @@
         "firstPlayPosted": false
       },
       "1466060": {
-        "playtime": 11,
+        "playtime": 42,
         "name": "Tainted Grail: The Fall of Avalon",
         "firstPlayPosted": true
       },
@@ -10035,8 +10035,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 161620,
+    "weeklyMinutes": 31,
+    "weeklyTotal": 161651,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
