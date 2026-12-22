@@ -9489,9 +9489,9 @@
         "firstPlayPosted": false
       },
       "1466060": {
-        "playtime": 0,
+        "playtime": 11,
         "name": "Tainted Grail: The Fall of Avalon",
-        "firstPlayPosted": false
+        "firstPlayPosted": true
       },
       "1501750": {
         "playtime": 99,
@@ -10035,8 +10035,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 36,
-    "weeklyTotal": 161609,
+    "weeklyMinutes": 11,
+    "weeklyTotal": 161620,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
