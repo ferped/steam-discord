@@ -7855,7 +7855,7 @@
         "firstPlayPosted": false
       },
       "2694490": {
-        "playtime": 1608,
+        "playtime": 1615,
         "name": "Path of Exile 2",
         "firstPlayPosted": false
       },
@@ -8011,8 +8011,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 442663,
+    "weeklyMinutes": 7,
+    "weeklyTotal": 442670,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
@@ -9489,7 +9489,7 @@
         "firstPlayPosted": false
       },
       "1466060": {
-        "playtime": 77,
+        "playtime": 93,
         "name": "Tainted Grail: The Fall of Avalon",
         "firstPlayPosted": true
       },
@@ -10035,8 +10035,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 161686,
+    "weeklyMinutes": 16,
+    "weeklyTotal": 161702,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
