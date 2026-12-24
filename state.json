@@ -3092,6 +3092,11 @@
         "name": "DOOM Eternal",
         "firstPlayPosted": false
       },
+      "787480": {
+        "playtime": 0,
+        "name": "Phoenix Wright: Ace Attorney Trilogy",
+        "firstPlayPosted": false
+      },
       "804010": {
         "playtime": 92,
         "name": "SteamWorld Quest: Hand of Gilgamech",
@@ -3677,7 +3682,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 390089,
     "weeklyTopGame": null,
-    "newGames": 0
+    "newGames": 1
   },
   "76561198197833939": {
     "games": {
