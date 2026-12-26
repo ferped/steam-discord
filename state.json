@@ -9553,6 +9553,11 @@
         "name": "Dome Keeper",
         "firstPlayPosted": false
       },
+      "1693980": {
+        "playtime": 0,
+        "name": "Dead Space",
+        "firstPlayPosted": false
+      },
       "1730700": {
         "playtime": 320,
         "name": "We Love Katamari REROLL+ Royal Reverie",
@@ -10043,7 +10048,7 @@
     "weeklyMinutes": 0,
     "weeklyTotal": 161845,
     "weeklyTopGame": "Pathogenic",
-    "newGames": 0
+    "newGames": 1
   },
   "steamSales": {},
   "sales": {},
