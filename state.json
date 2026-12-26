@@ -7955,7 +7955,7 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 2095,
+        "playtime": 2130,
         "name": "Grand Theft Auto V Enhanced",
         "firstPlayPosted": true
       },
@@ -8016,8 +8016,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 442887,
+    "weeklyMinutes": 35,
+    "weeklyTotal": 442922,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
