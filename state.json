@@ -9554,9 +9554,9 @@
         "firstPlayPosted": false
       },
       "1693980": {
-        "playtime": 0,
+        "playtime": 26,
         "name": "Dead Space",
-        "firstPlayPosted": false
+        "firstPlayPosted": true
       },
       "1730700": {
         "playtime": 320,
@@ -10045,8 +10045,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 161944,
+    "weeklyMinutes": 26,
+    "weeklyTotal": 161970,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
