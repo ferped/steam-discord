@@ -7955,7 +7955,7 @@
         "firstPlayPosted": false
       },
       "3240220": {
-        "playtime": 2190,
+        "playtime": 2220,
         "name": "Grand Theft Auto V Enhanced",
         "firstPlayPosted": true
       },
@@ -8017,7 +8017,7 @@
     },
     "level": 30,
     "weeklyMinutes": 30,
-    "weeklyTotal": 442982,
+    "weeklyTotal": 443012,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
@@ -9939,7 +9939,7 @@
         "firstPlayPosted": false
       },
       "3808690": {
-        "playtime": 861,
+        "playtime": 891,
         "name": "Pathogenic",
         "firstPlayPosted": true
       },
@@ -10045,8 +10045,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 162023,
+    "weeklyMinutes": 30,
+    "weeklyTotal": 162053,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
