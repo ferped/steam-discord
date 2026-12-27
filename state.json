@@ -9934,7 +9934,7 @@
         "firstPlayPosted": false
       },
       "3796720": {
-        "playtime": 107,
+        "playtime": 108,
         "name": "Mr. Magpie’s Harmless Card Game Demo",
         "firstPlayPosted": false
       },
@@ -10045,8 +10045,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 2,
-    "weeklyTotal": 162112,
+    "weeklyMinutes": 1,
+    "weeklyTotal": 162113,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
