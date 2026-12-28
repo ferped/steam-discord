@@ -3676,13 +3676,18 @@
         "playtime": 159,
         "name": "Dungeonbound",
         "firstPlayPosted": true
+      },
+      "5279840": {
+        "playtime": 0,
+        "name": "SCRAPSCRAP",
+        "firstPlayPosted": false
       }
     },
     "level": 20,
     "weeklyMinutes": 0,
     "weeklyTotal": 390089,
     "weeklyTopGame": null,
-    "newGames": 0
+    "newGames": 1
   },
   "76561198197833939": {
     "games": {
