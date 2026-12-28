@@ -3678,14 +3678,14 @@
         "firstPlayPosted": true
       },
       "5279840": {
-        "playtime": 180,
+        "playtime": 210,
         "name": "SCRAPSCRAP",
         "firstPlayPosted": true
       }
     },
     "level": 20,
     "weeklyMinutes": 30,
-    "weeklyTotal": 390269,
+    "weeklyTotal": 390299,
     "weeklyTopGame": "SCRAPSCRAP",
     "newGames": 0
   },
