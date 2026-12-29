@@ -4961,6 +4961,11 @@
         "name": "Dispatch",
         "firstPlayPosted": true
       },
+      "2694490": {
+        "playtime": 23,
+        "name": "Path of Exile 2",
+        "firstPlayPosted": false
+      },
       "2767030": {
         "playtime": 146,
         "name": "Marvel Rivals",
@@ -5008,10 +5013,10 @@
       }
     },
     "level": 17,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 189012,
-    "weeklyTopGame": null,
-    "newGames": 0
+    "weeklyMinutes": 23,
+    "weeklyTotal": 189035,
+    "weeklyTopGame": "Path of Exile 2",
+    "newGames": 1
   },
   "76561198089331916": {
     "games": {
