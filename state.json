@@ -9479,7 +9479,7 @@
         "firstPlayPosted": false
       },
       "1404850": {
-        "playtime": 1637,
+        "playtime": 1662,
         "name": "Luck be a Landlord",
         "firstPlayPosted": false
       },
@@ -10050,8 +10050,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 162151,
+    "weeklyMinutes": 25,
+    "weeklyTotal": 162176,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
