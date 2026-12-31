@@ -4962,7 +4962,7 @@
         "firstPlayPosted": true
       },
       "2694490": {
-        "playtime": 113,
+        "playtime": 143,
         "name": "Path of Exile 2",
         "firstPlayPosted": false
       },
@@ -5014,7 +5014,7 @@
     },
     "level": 17,
     "weeklyMinutes": 30,
-    "weeklyTotal": 189125,
+    "weeklyTotal": 189155,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
@@ -7870,7 +7870,7 @@
         "firstPlayPosted": false
       },
       "2694490": {
-        "playtime": 1769,
+        "playtime": 1797,
         "name": "Path of Exile 2",
         "firstPlayPosted": false
       },
@@ -8026,8 +8026,8 @@
       }
     },
     "level": 30,
-    "weeklyMinutes": 30,
-    "weeklyTotal": 443104,
+    "weeklyMinutes": 28,
+    "weeklyTotal": 443132,
     "weeklyTopGame": "Path of Exile 2",
     "newGames": 0
   },
@@ -9949,7 +9949,7 @@
         "firstPlayPosted": false
       },
       "3808690": {
-        "playtime": 1220,
+        "playtime": 1262,
         "name": "Pathogenic",
         "firstPlayPosted": true
       },
@@ -10055,8 +10055,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 0,
-    "weeklyTotal": 162570,
+    "weeklyMinutes": 42,
+    "weeklyTotal": 162612,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
