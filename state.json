@@ -9159,7 +9159,7 @@
         "firstPlayPosted": false
       },
       "570940": {
-        "playtime": 820,
+        "playtime": 841,
         "name": "DARK SOULS™: REMASTERED",
         "firstPlayPosted": false
       },
@@ -10055,8 +10055,8 @@
       }
     },
     "level": 32,
-    "weeklyMinutes": 7,
-    "weeklyTotal": 162655,
+    "weeklyMinutes": 21,
+    "weeklyTotal": 162676,
     "weeklyTopGame": "Pathogenic",
     "newGames": 0
   },
